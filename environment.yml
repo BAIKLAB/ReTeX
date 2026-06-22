@@ -1,0 +1,20 @@
+name: retex
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch>=2.0
+  - torchvision>=0.15
+  - pytorch-cuda=11.8
+  - numpy
+  - scipy
+  - pandas
+  - pillow
+  - tqdm
+  - pip:
+      - open-clip-torch
+      - datasets

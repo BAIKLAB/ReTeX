@@ -1,0 +1,9 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+tqdm
+open-clip-torch
+datasets
+Pillow
+scipy
+pandas
